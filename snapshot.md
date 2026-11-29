@@ -1,6 +1,6 @@
 # EarlETF 图表周刊 · 指标看板 —— 数据快照
 
-> 生成时间：2026-11-29 02:20（北京时间）　最新行情日：2026-11-27
+> 生成时间：2026-11-30 02:48（北京时间）　最新行情日：2026-11-27
 > 在线看板：https://wj624.github.io/earl-etf-dashboard/
 > 机器可读全量数据：https://wj624.github.io/earl-etf-dashboard/data.json
 
